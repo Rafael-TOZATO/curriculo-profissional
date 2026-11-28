@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="banner-animado.gif" alt="Rafael Ornelas Tozato - Banner Institucional Animado" width="100%">
+  <img src="1795845583685.gif" alt="Currículo Profissional — Garantia da Qualidade, Governança 4.0 e Metodologias Ágeis" title="Currículo Profissional — Garantia da Qualidade, Governança 4.0 e Metodologias Ágeis" width="100%">
 </p>
-
 
 <p align="center">
   <!-- STATUS & GOVERNANÇA PRINCIPAL -->
