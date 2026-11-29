@@ -76,18 +76,25 @@ Especialista em Garantia da Qualidade, Governança Industrial e Indústria 4.0. 
 - **Católica Lisbon School of Business and Economics:** A Sustentabilidade nas Empresas - Do Diagnóstico ao Reporting
 - **Santander Open Academy:** Cursor com Python: Desenvolvimento Inteligente com IA
 
-## ✍️ Publicações & Artigos (Medium)
+✍️ Publicações & Artigos (Medium)
 
-- **Desliguei a internet. Meu agente de IA continuou programando.**
-- **SoundGraph: recomendação de músicas explicável com grafos no Neo4j**
-- **Arquitetura de agentes de IA e Protocolos de Contexto (MCP)**
-- **Da Qualidade Industrial à Inteligência Artificial Aplicada**
-- **Da Bancada à Engenharia 4.0: Estratégias de arquitetura, PWA, organização de código e governança de ativos digitais**
-- **Da Engenharia à Inteligência Artificial: Concluindo a Trilha IBM na DIO e Consolidando a Nova Era Tecnológica**
-- **FinanCIA: Como criei um App de Organização de Finanças Pessoais usando Vibe Coding e IA**
-- **Aurora BI: Construindo um Painel Executivo de Inteligência Financeira**
-- **Modelagem Dimensional com Power BI: Do Zero ao Star Schema (Projeto Financial Sample)**
-- **Da Engenharia à Governança 4.0: Consolidação quantitativa das certificações oficiais e carga horária técnica**  
+**Governança 4.0, Risco & Qualidade**
+* [Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança](https://medium.com/@ornelas.tozato/como-arquitetar-pipelines-de-detec%C3%A7%C3%A3o-de-fraudes-em-pagamentos-em-tempo-real-com-governan%C3%A7a-e-ed0bc6315590?sharedUserId=ornelas.tozato)
+* [Da Visibilidade à Autonomia: Como Agentes de IA Autônomos Estão Redefinindo a Governança 4.0](https://medium.com/@ornelas.tozato/da-visibilidade-%C3%A0-autonomia-como-agentes-de-ia-aut%C3%B4nomos-est%C3%A3o-redefinindo-a-governan%C3%A7a-4-0-cc4a42546137?sharedUserId=ornelas.tozato)
+* [Dado É o Novo Reagente do Processo](https://medium.com/@ornelas.tozato/dado-%C3%A9-o-novo-reagente-do-processo-c8f65783353e?sharedUserId=ornelas.tozato)
+* [Da Bancada à Engenharia 4.0](https://medium.com/@ornelas.tozato/da-bancada-%C3%A0-engenharia-4-0-28547dca5779?sharedUserId=ornelas.tozato)
+
+**IA Aplicada, Agentes & Grafos**
+* [Arquitetura de Agentes de IA e Protocolos de Contexto (MCP): Do Conceito à Implementação](https://medium.com/@ornelas.tozato/arquitetura-de-agentes-de-ia-e-protocolos-de-contexto-mcp-do-conceito-%C3%A0-implementa%C3%A7%C3%A3o-5b63bfb323be?sharedUserId=ornelas.tozato)
+* [Desliguei a Internet, Meu Agente de IA Continuou Programando](https://medium.com/@ornelas.tozato/desliguei-a-internet-meu-agente-de-ia-continuou-programando-6882fa10b74a?sharedUserId=ornelas.tozato)
+* [SoundGraph: Recomendação de Músicas Explicável com Grafos no Neo4j](https://medium.com/@ornelas.tozato/soundgraph-recomenda%C3%A7%C3%A3o-de-m%C3%BAsicas-explic%C3%A1vel-com-grafos-no-neo4j-665be1f8082f?sharedUserId=ornelas.tozato)
+
+**Dados, Business Intelligence & Aplicações com IA**
+* [De Planilhas Estáticas a Agent Skills: Como Estruturar BI e Monetizar Engenharia na Agensi](https://medium.com/@ornelas.tozato/de-planilhas-est%C3%A1ticas-a-agent-skills-como-estruturar-bi-e-monetizar-engenharia-na-agensi-36305ec4faf5?sharedUserId=ornelas.tozato)
+* [Modelagem Dimensional com Power BI: Do Zero ao Star Schema (Projeto Financial Sample)](https://medium.com/@ornelas.tozato/modelagem-dimensional-com-power-bi-do-zero-ao-star-schema-projeto-financial-sample-beb044e37996?sharedUserId=ornelas.tozato)
+* [Do Relatório Executivo ao Processamento de Dados: A Evolução Prática no Power BI](https://medium.com/@ornelas.tozato/do-relat%C3%B3rio-executivo-ao-processamento-de-dados-a-evolu%C3%A7%C3%A3o-pr%C3%A1tica-no-power-bi-79828e90ea68?sharedUserId=ornelas.tozato)
+* [FinanCIA: Como Criei um App de Organização de Finanças Pessoais Usando Vibe Coding e IA](https://medium.com/@ornelas.tozato/financia-como-criei-um-app-de-organiza%C3%A7%C3%A3o-de-finan%C3%A7as-pessoais-usando-vibe-coding-e-ia-84fa1863ec3d?sharedUserId=ornelas.tozato)
+* [Trilha IBM DIO](https://medium.com/@ornelas.tozato/trilha-ibm-dio-f0e0dde7734d?sharedUserId=ornelas.tozato) 
 
 ## 🛡️ Governança 4.0 — Segurança e Qualidade
 
