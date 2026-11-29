@@ -3,14 +3,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ISO_9001-Qualidade-blue?style=flat-square" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Lean_Six_Sigma-Green_Belt-2e8540?style=flat-square" alt="Lean Six Sigma Green Belt">
-  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria_4.0-d97706?style=flat-square" alt="Governança Indústria 4.0">
-  <img src="https://img.shields.io/badge/AI_Agents_%26_MCP-IA_Aplicada-6d28d9?style=flat-square" alt="AI Agents & MCP">
-  <img src="https://img.shields.io/badge/Python_|_Power_BI_|_Neo4j-Dados_%26_Automação-1f2937?style=flat-square" alt="Python, Power BI e Neo4j">
+  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0052CC?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
+  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-1E6B3A?style=for-the-badge" alt="Lean Six Sigma Green Belt">
+  <img src="https://img.shields.io/badge/Governan%C3%A7a-Ind%C3%BAstria%204.0-D97706?style=for-the-badge" alt="Governança Indústria 4.0">
+  <img src="https://img.shields.io/badge/AI%20Agents%20%26%20MCP-IA%20Aplicada-6D28D9?style=for-the-badge" alt="AI Agents & MCP">
+  <img src="https://img.shields.io/badge/Dados%20%26%20Automa%C3%A7%C3%A3o-Python%20%7C%20Power%20BI%20%7C%20Neo4j-1F2937?style=for-the-badge&logo=python&logoColor=white" alt="Python, Power BI e Neo4j">
 </p>
 
-📄 **Currículo Oficial:** [Visualizar / Baixar em PDF](Curriculo_Rafael_Ornelas_Tozato.pdf)
+<p align="center">
+  <a href="Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf">
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo%20Oficial-Baixar%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1F2937" alt="Currículo Oficial — Baixar PDF">
+  </a>
+</p>
 
 # Rafael Ornelas Tozato
 
@@ -78,25 +82,25 @@ Especialista em Garantia da Qualidade, Governança Industrial e Indústria 4.0. 
 - **Católica Lisbon School of Business and Economics:** A Sustentabilidade nas Empresas - Do Diagnóstico ao Reporting
 - **Santander Open Academy:** Cursor com Python: Desenvolvimento Inteligente com IA
 
-✍️ Publicações & Artigos (Medium)
+## ✍️ Publicações & Artigos (Medium)
 
-**Governança 4.0, Risco & Qualidade**
+### Governança 4.0, Risco & Qualidade
 * [Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança](https://medium.com/@ornelas.tozato/como-arquitetar-pipelines-de-detec%C3%A7%C3%A3o-de-fraudes-em-pagamentos-em-tempo-real-com-governan%C3%A7a-e-ed0bc6315590?sharedUserId=ornelas.tozato)
 * [Da Visibilidade à Autonomia: Como Agentes de IA Autônomos Estão Redefinindo a Governança 4.0](https://medium.com/@ornelas.tozato/da-visibilidade-%C3%A0-autonomia-como-agentes-de-ia-aut%C3%B4nomos-est%C3%A3o-redefinindo-a-governan%C3%A7a-4-0-cc4a42546137?sharedUserId=ornelas.tozato)
 * [Dado É o Novo Reagente do Processo](https://medium.com/@ornelas.tozato/dado-%C3%A9-o-novo-reagente-do-processo-c8f65783353e?sharedUserId=ornelas.tozato)
 * [Da Bancada à Engenharia 4.0](https://medium.com/@ornelas.tozato/da-bancada-%C3%A0-engenharia-4-0-28547dca5779?sharedUserId=ornelas.tozato)
 
-**IA Aplicada, Agentes & Grafos**
+### IA Aplicada, Agentes & Grafos
 * [Arquitetura de Agentes de IA e Protocolos de Contexto (MCP): Do Conceito à Implementação](https://medium.com/@ornelas.tozato/arquitetura-de-agentes-de-ia-e-protocolos-de-contexto-mcp-do-conceito-%C3%A0-implementa%C3%A7%C3%A3o-5b63bfb323be?sharedUserId=ornelas.tozato)
 * [Desliguei a Internet, Meu Agente de IA Continuou Programando](https://medium.com/@ornelas.tozato/desliguei-a-internet-meu-agente-de-ia-continuou-programando-6882fa10b74a?sharedUserId=ornelas.tozato)
 * [SoundGraph: Recomendação de Músicas Explicável com Grafos no Neo4j](https://medium.com/@ornelas.tozato/soundgraph-recomenda%C3%A7%C3%A3o-de-m%C3%BAsicas-explic%C3%A1vel-com-grafos-no-neo4j-665be1f8082f?sharedUserId=ornelas.tozato)
 
-**Dados, Business Intelligence & Aplicações com IA**
+### Dados, Business Intelligence & Aplicações com IA
 * [De Planilhas Estáticas a Agent Skills: Como Estruturar BI e Monetizar Engenharia na Agensi](https://medium.com/@ornelas.tozato/de-planilhas-est%C3%A1ticas-a-agent-skills-como-estruturar-bi-e-monetizar-engenharia-na-agensi-36305ec4faf5?sharedUserId=ornelas.tozato)
 * [Modelagem Dimensional com Power BI: Do Zero ao Star Schema (Projeto Financial Sample)](https://medium.com/@ornelas.tozato/modelagem-dimensional-com-power-bi-do-zero-ao-star-schema-projeto-financial-sample-beb044e37996?sharedUserId=ornelas.tozato)
 * [Do Relatório Executivo ao Processamento de Dados: A Evolução Prática no Power BI](https://medium.com/@ornelas.tozato/do-relat%C3%B3rio-executivo-ao-processamento-de-dados-a-evolu%C3%A7%C3%A3o-pr%C3%A1tica-no-power-bi-79828e90ea68?sharedUserId=ornelas.tozato)
 * [FinanCIA: Como Criei um App de Organização de Finanças Pessoais Usando Vibe Coding e IA](https://medium.com/@ornelas.tozato/financia-como-criei-um-app-de-organiza%C3%A7%C3%A3o-de-finan%C3%A7as-pessoais-usando-vibe-coding-e-ia-84fa1863ec3d?sharedUserId=ornelas.tozato)
-* [Trilha IBM DIO](https://medium.com/@ornelas.tozato/trilha-ibm-dio-f0e0dde7734d?sharedUserId=ornelas.tozato) 
+* [Trilha IBM DIO](https://medium.com/@ornelas.tozato/trilha-ibm-dio-f0e0dde7734d?sharedUserId=ornelas.tozato)
 
 ## 🛡️ Governança 4.0 — Segurança e Qualidade
 
