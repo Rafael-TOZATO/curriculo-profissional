@@ -10,6 +10,8 @@
   <img src="https://img.shields.io/badge/Python_|_Power_BI_|_Neo4j-Dados_%26_Automação-1f2937?style=flat-square" alt="Python, Power BI e Neo4j">
 </p>
 
+📄 **Currículo Oficial:** [Visualizar / Baixar em PDF](Curriculo_Rafael_Ornelas_Tozato.pdf)
+
 # Rafael Ornelas Tozato
 
 > **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**
