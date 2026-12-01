@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf">
+  <a href="Currículo_Executivo_Rafael_Ornelas_Tozato.pdf">
     <img src="https://img.shields.io/badge/Curr%C3%ADculo%20Oficial-Baixar%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1F2937" alt="Currículo Oficial — Baixar PDF">
   </a>
 </p>
