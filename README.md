@@ -1,12 +1,7 @@
 <p align="center">
+<p align="center">
   <img src="1796273076898.gif" alt="Currículo Profissional — Garantia da Qualidade, Governança 4.0 e Metodologias Ágeis" title="Currículo Profissional — Garantia da Qualidade, Governança 4.0 e Metodologias Ágeis" width="100%">
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0052CC?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-1E6B3A?style=for-the-badge" alt="Lean Six Sigma Green Belt">
-</p>
-
 
 <p align="center">
   <img src="https://img.shields.io/badge/Qualidade-ISO%209001-0052CC?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
