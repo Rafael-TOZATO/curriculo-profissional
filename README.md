@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="Curriculo_Rafael_Ornelas_Tozato_Executivo.pdf">
+  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20(1).pdf">
     <img src="https://img.shields.io/badge/Curr%C3%ADculo%20Oficial-Baixar%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1F2937" alt="Currículo Oficial — Baixar PDF">
   </a>
   <a href="https://rafael-tozato-hub.vercel.app/">
@@ -105,13 +105,9 @@ Especialista em Garantia da Qualidade, Governança Industrial e Indústria 4.0. 
 - [FinanCIA: Como Criei um App de Organização de Finanças Pessoais Usando Vibe Coding e IA](https://medium.com/@ornelas.tozato/financia-como-criei-um-app-de-organiza%C3%A7%C3%A3o-de-finan%C3%A7as-pessoais-usando-vibe-coding-e-ia-84fa1863ec3d?sharedUserId=ornelas.tozato)
 - [Trilha IBM DIO](https://medium.com/@ornelas.tozato/trilha-ibm-dio-f0e0dde7734d?sharedUserId=ornelas.tozato)
 
-## 🛡️ Governança 4.0 — Segurança e Qualidade
-
-Este perfil consolida padrões automatizados de Governança 4.0 para assegurar integridade dos artefatos, rastreabilidade das entregas, gestão de dependências e conformidade técnica avançada.
-
-- **Automação de Qualidade e Segurança:** Análises automatizadas e portas de verificação (*status checks*) integradas aos fluxos de entrega.
-- **Fluxo Contínuo:** Padronização rigorosa de versionamento e gerenciamento de ativos digitais.
-- **Integridade de Repositórios:** Proteção de branch e padrões de engenharia alinhados às exigências da Indústria 4.0.
+<p align="center">
+  <b>Engenharia Química | Garantia da Qualidade | Governança 4.0</b>
+</p>
 
 ## 📬 CONTATOS E PERFIS
 
@@ -123,17 +119,4 @@ Este perfil consolida padrões automatizados de Governança 4.0 para assegurar i
 - **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
 
 🐙 **CODES & REPOSITORIES**
-- **GitHub:**<br>https://github.com/Rafael-TOZATO
-
-✍️ **ARTICLES & PUBLICATIONS**
-- **Medium:**<br>https://medium.com/@ornelas.tozato
-- **DEV Community:**<br>https://dev.to/rafaeltozato
-
-🪟 **MICROSOFT LEARN**
-- **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
-
-💼 **LINKEDIN**
-- **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
-
-📬 **CONTACT**
-- **E-mail:**<br>ornelas.tozato@gmail.com
+- **GitHub:**<br>
