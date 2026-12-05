@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="1796273076898.gif" alt="Currículo Profissional — Garantia da Qualidade, Governança 4.0 e Metodologias Ágeis" title="Currículo Profissional — Garantia da Qualidade, Governança 4.0 e Metodologias Ágeis" width="100%">
+  <img src="banner-governan%C3%A7a-qualidade-4-0.gif" alt="Currículo Profissional — Garantia da Qualidade, Governança 4.0 e Metodologias Ágeis" title="Currículo Profissional — Garantia da Qualidade, Governança 4.0 e Metodologias Ágeis" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato%20(1).pdf">
+  <a href="Curr%C3%ADculo_Executivo_Rafael_Ornelas_Tozato.pdf">
     <img src="https://img.shields.io/badge/Curr%C3%ADculo%20Oficial-Baixar%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1F2937" alt="Currículo Oficial — Baixar PDF">
   </a>
   <a href="https://rafael-tozato-hub.vercel.app/">
@@ -119,4 +119,17 @@ Especialista em Garantia da Qualidade, Governança Industrial e Indústria 4.0. 
 - **Creator:**<br>https://www.agensi.io/creators/rafael-ornelas-tozato
 
 🐙 **CODES & REPOSITORIES**
-- **GitHub:**<br>
+- **GitHub:**<br>https://github.com/Rafael-TOZATO
+
+✍️ **ARTICLES & PUBLICATIONS**
+- **Medium:**<br>https://medium.com/@ornelas.tozato
+- **DEV Community:**<br>https://dev.to/rafaeltozato
+
+🪟 **MICROSOFT LEARN**
+- **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
+
+💼 **LINKEDIN**
+- **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
+
+📬 **CONTACT**
+- **E-mail:**<br>ornelas.tozato@gmail.com
