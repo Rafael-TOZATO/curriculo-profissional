@@ -4,7 +4,6 @@
 
 <h1 align="center">Rafael Ornelas Tozato</h1>
 <p align="center"><strong>AI Engineer · Garantia da Qualidade · Governança 4.0 · Engenharia Química</strong></p>
-<p align="center">Qualidade Industrial · Engenharia · Automação · Dados · Inteligência Artificial Aplicada</p>
 
 <p align="center">
   <a href="https://rafael-tozato-hub.vercel.app/"><img src="https://img.shields.io/badge/Hub_Profissional-Acessar-BFDBFE?style=flat-square&logo=vercel&logoColor=1E3A8A&labelColor=EFF6FF" alt="Hub Profissional"></a>
