@@ -32,7 +32,8 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
 - Especialista em Governança 4.0 e Qualidade
 - Analista de Inteligência de Negócio
 
-**Idiomas:** Inglês e Espanhol — nível intermediário.
+**Idiomas:** 
+- Inglês e Espanhol — nível intermediário.
 
 ## Competências profissionais
 
