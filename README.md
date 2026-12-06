@@ -20,7 +20,7 @@
   <a href="mailto:ornelas.tozato@gmail.com"><img src="https://img.shields.io/badge/E--mail-Contato-FECDD3?style=flat-square&logo=gmail&logoColor=881337&labelColor=FFF1F2" alt="E-mail"></a>
 </p>
 
-## . Perfil profissional
+## Perfil profissional
 
 Especialista em Garantia da Qualidade, Governança Industrial e Indústria 4.0, com experiência em processos químicos, sistemas de gestão, ISO 9001, melhoria contínua e Lean Six Sigma.
 
@@ -35,14 +35,14 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
 
 **Idiomas:** Inglês e Espanhol — nível intermediário.
 
-## . Competências profissionais
+## Competências profissionais
 
-- **Governança, Qualidade e Processos:** Sistemas de Gestão da Qualidade (ISO 9001), Garantia e Controle de Qualidade, Governança Industrial 4.0, gestão de processos e padronização operacional, auditorias, CAPA, tratamento de não conformidades, Lean Six Sigma (Green Belt), SASSMAQ, OEA e ANVISA.
-- **Inteligência Artificial e Ciência de Dados:** IA Generativa, agentes autônomos e LLMs, RAG (Retrieval-Augmented Generation), Model Context Protocol (MCP), Ollama, Qwen, Gemini, OpenCode, LlamaIndex, ChromaDB, Neo4j (modelagem de grafos), Power BI e Machine Learning.
-- **Engenharia de Software:** Python, JavaScript, TypeScript, Node.js, React, Next.js, HTML5, CSS3, SQL, DAX, APIs REST, Docker, Azure, GitHub Actions, Vercel e Progressive Web Applications (PWA).
-- **Gestão e Metodologias:** Melhoria contínua, gestão de projetos, Scrum e metodologias ágeis, indicadores de desempenho, análise de dados e tomada de decisão.
+**Governança, Qualidade e Processos:** Sistemas de Gestão da Qualidade (ISO 9001), Garantia e Controle de Qualidade, Governança Industrial 4.0, gestão de processos e padronização operacional, auditorias, CAPA, tratamento de não conformidades, Lean Six Sigma (Green Belt), SASSMAQ, OEA e ANVISA.
+**Inteligência Artificial e Ciência de Dados:** IA Generativa, agentes autônomos e LLMs, RAG (Retrieval-Augmented Generation), Model Context Protocol (MCP), Ollama, Qwen, Gemini, OpenCode, LlamaIndex, ChromaDB, Neo4j (modelagem de grafos), Power BI e Machine Learning.
+**Engenharia de Software:** Python, JavaScript, TypeScript, Node.js, React, Next.js, HTML5, CSS3, SQL, DAX, APIs REST, Docker, Azure, GitHub Actions, Vercel e Progressive Web Applications (PWA).
+**Gestão e Metodologias:** Melhoria contínua, gestão de projetos, Scrum e metodologias ágeis, indicadores de desempenho, análise de dados e tomada de decisão.
 
-## . Experiência profissional
+## Experiência profissional
 
 ### **Center Tintas Arco Íris Ltda. — Decor & Art**
 **Analista de Garantia da Qualidade | Gestão de Processos e Conformidade** · `Nov/2024 – Fev/2025`
@@ -67,13 +67,13 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
 - Desenvolvimento de produtos, incluindo tintas e aditivos.
 - Interface técnica com SENAI e IPT.
 
-## . Formação acadêmica
+##  Formação acadêmica
 
 - **Centro Universitário UniFatecie** — Bacharelado em Engenharia Química (`Mai/2024 – Dez/2029`)
 
-## . Certificações e formações profissionais
+## Certificações e formações profissionais
 
-- **Microsoft e Engenharia de Inteligência Artificial**
+- **Microsoft e Engenharia de IA**
   - Microsoft: Foundry Agentic Engineer
   - Microsoft Learn: Transcript — Dynamics 365, ERP, Supply Chain e Cloud
   - IBM / DIO: Bootcamp IBM Bob — IA de Nível Empresarial
@@ -89,7 +89,7 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
   - Escola EDTI: Green Belt / White Belt em Lean Six Sigma
   - Católica Lisbon School of Business and Economics: A Sustentabilidade nas Empresas — Do Diagnóstico ao Reporting
 
-## . Projetos e aplicações
+##  Projetos e aplicações
 
 | Projeto | Escopo Técnico | Acesso |
 | :--- | :--- | :--- |
@@ -102,7 +102,7 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
 | **ATS Resume Generator** | Análise e otimização de currículos para sistemas ATS | <a href="https://github.com/Rafael-TOZATO/ats-resume-generator-dio"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório ATS Resume Generator"></a> |
 | **Recomendação com Neo4j** | Modelagem de relacionamentos em grafos e consultas Cypher | <a href="https://github.com/Rafael-TOZATO/recomendacao-musicas-neo4j"><img src="https://img.shields.io/badge/Reposit%C3%B3rio-Abrir-CBD5E1?style=flat-square&logo=github&logoColor=0F172A&labelColor=F8FAFC" alt="Repositório Recomendação com Neo4j"></a> |
 
-## . Publicações e artigos técnicos
+## Publicações e artigos técnicos
 
 ### Governança 4.0, Risco e Qualidade
 - **Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança**<br>
@@ -138,7 +138,7 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
 - **Trilha IBM DIO**<br>
   <a href="https://medium.com/@ornelas.tozato/trilha-ibm-dio-f0e0dde7734d?sharedUserId=ornelas.tozato"><img src="https://img.shields.io/badge/Artigo-Ler_no_Medium-E9D5FF?style=flat-square&logo=medium&logoColor=581C87&labelColor=FAF5FF" alt="Ler no Medium"></a>
 
-## . Tecnologias e ferramentas
+##  Tecnologias e ferramentas
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-FEFCE8?style=flat-square&logo=python&logoColor=A16207" alt="Python">
@@ -161,9 +161,7 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
   <img src="https://img.shields.io/badge/Vercel-F8FAFC?style=flat-square&logo=vercel&logoColor=0F172A" alt="Vercel">
 </p>
 
-#logoColor=1E3A8A&labelColor=EFF6FF" 
-
-## . Publicações e artigos técnicos
+## Publicações e artigos técnicos
 
 ### Governança 4.0, Risco e Qualidade
 - **Como Arquitetar Pipelines de Detecção de Fraudes em Pagamentos em Tempo Real com Governança**<br>
