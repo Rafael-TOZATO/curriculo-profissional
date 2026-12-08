@@ -141,24 +141,10 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
 ##  Tecnologias e ferramentas
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-FEFCE8?style=flat-square&logo=python&logoColor=A16207" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-EFF6FF?style=flat-square&logo=typescript&logoColor=1D4ED8" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-FEFCE8?style=flat-square&logo=javascript&logoColor=A16207" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Next.js-F8FAFC?style=flat-square&logo=nextdotjs&logoColor=0F172A" alt="Next.js">
-  <img src="https://img.shields.io/badge/React-F0F9FF?style=flat-square&logo=react&logoColor=0369A1" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-F0FDF4?style=flat-square&logo=nodedotjs&logoColor=15803D" alt="Node.js">
-  <img src="https://img.shields.io/badge/Power_BI-FFFBEB?style=flat-square&logo=powerbi&logoColor=B45309" alt="Power BI">
-  <img src="https://img.shields.io/badge/PostgreSQL-F0F9FF?style=flat-square&logo=postgresql&logoColor=0369A1" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MySQL-F0F9FF?style=flat-square&logo=mysql&logoColor=0369A1" alt="MySQL">
-  <br>
-  <img src="https://img.shields.io/badge/Neo4j-F0F9FF?style=flat-square&logo=neo4j&logoColor=0369A1" alt="Neo4j">
-  <img src="https://img.shields.io/badge/Kafka_%26_Flink-F8FAFC?style=flat-square&logo=apachekafka&logoColor=0F172A" alt="Kafka & Flink">
-  <img src="https://img.shields.io/badge/n8n-FFF1F2?style=flat-square&logo=n8n&logoColor=BE123C" alt="n8n">
-  <img src="https://img.shields.io/badge/Ollama-F8FAFC?style=flat-square&logo=ollama&logoColor=0F172A" alt="Ollama">
-  <img src="https://img.shields.io/badge/Docker-F0F9FF?style=flat-square&logo=docker&logoColor=0369A1" alt="Docker">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-EFF6FF?style=flat-square&logo=microsoftazure&logoColor=1D4ED8" alt="Microsoft Azure">
-  <img src="https://img.shields.io/badge/GitHub_Actions-F8FAFC?style=flat-square&logo=githubactions&logoColor=0F172A" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Vercel-F8FAFC?style=flat-square&logo=vercel&logoColor=0F172A" alt="Vercel">
+  <img
+    src="./banner-stacks-tecnologias-animado.gif"
+    alt="Rafael Tozato | Stacks e Tecnologias"
+    width="100%">
 </p>
 
 ## Publicações e artigos técnicos
