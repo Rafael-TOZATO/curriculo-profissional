@@ -140,6 +140,7 @@ O direcionamento profissional integra conhecimento industrial, governança de pr
 
 ##  Tecnologias e ferramentas
 
+
 <p align="center">
   <img
     src="./banner-stacks-tecnologias-animado.gif"
